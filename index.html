@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <title>4x4 數字填格遊戲</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- 手機響應式 -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>4x4 數字填格遊戲</h1>
+  <div id="board"></div>
+
+  <div class="controls">
+    <button id="undoBtn">⬅️ 上一步</button>
+    <button id="resetBtn">🔄 重置</button>
+  </div>
+
+  <!-- 數字選擇彈窗 -->
+  <div id="numberPopup" class="popup">
+    <div class="popup-content">
+      <h2>選擇起始數字</h2>
+      <div id="numberButtons"></div>
+      <button id="closePopup">取消</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
